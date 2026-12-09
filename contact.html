@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aron Mazri — Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Aron Mazri</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="projets.html">Projets</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Me contacter pour créer votre site</h2>
+            <p>Vous avez un projet de site vitrine ou une idée d'application web ? Remplissez ce formulaire pour en discuter.</p>
+
+            <form id="contact" action="#" method="get">
+                <label for="nom">Votre nom</label>
+                <input type="text" id="nom" name="nom" required>
+
+                <label for="email">Votre email</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="sujet">Type de projet</label>
+                <select id="sujet" name="sujet">
+                    <option value="">Choisir...</option>
+                    <option value="vitrine">Création d'un site vitrine</option>
+                    <option value="refonte">Refonte de site existant</option>
+                    <option value="stage">Proposition de stage / alternance</option>
+                </select>
+
+                <div>
+                    <p>Moyen de contact préféré :</p>
+                    <input type="radio" id="canal-mail" name="canal" value="mail" checked>
+                    <label for="canal-mail">Par email</label>
+                    <input type="radio" id="canal-tel" name="canal" value="tel">
+                    <label for="canal-tel">Par téléphone</label>
+                </div>
+
+                <label for="message">Votre message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+
+                <div>
+                    <input type="checkbox" id="ok" name="ok" required>
+                    <label for="ok">J'accepte d'être recontacté au sujet de ma demande</label>
+                </div>
+
+                <button type="submit">Envoyer</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Aron Mazri — Étudiant en Bachelor IA</p>
+    </footer>
+</body>
+</html>
